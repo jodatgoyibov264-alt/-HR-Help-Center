@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>HR Help Center — подбор персонала в Ташкенте</title>
+<meta name="claude:search" content="Сайт кадрового агентства HR Help Center в Ташкенте. Компании находят сотрудников по вакансиям, кандидаты отправляют резюме, есть фильтр вакансий, форма заявки в Telegram и FAQ. Тёмный дизайн с синим неоновым свечением, как у логотипа с буквой S. Похоже на сайт рекрутингового агентства.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07090f;--bg2:#0d1220;--card:#111830;--line:#1f2a4a;--tx:#e8eeff;--mu:#8e9bc0;--b1:#1e6bff;--b2:#4fb4ff;--b3:#0a2a7a;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:80px;height:100%}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:hidden;min-height:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+h1,h2,h3{font-family:Unbounded,Manrope,sans-serif;line-height:1.15;margin:0}
+a{color:inherit;text-decoration:none}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:84px 0}
+h2{font-size:clamp(26px,4vw,40px);margin-bottom:14px}
+.sub{color:var(--mu);max-width:560px;margin:0 0 40px}
+.glow{position:absolute;border-radius:50%;filter:blur(90px);pointer-events:none}
+header{position:sticky;top:0;z-index:50;background:rgba(7,9,15,.8);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:Unbounded,sans-serif;font-weight:700;font-size:15px}
+.brand svg{width:34px;height:34px}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:14px;color:var(--mu)}
+nav a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:700;font-size:15px;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s}
+.btn.p{background:linear-gradient(135deg,var(--b1),var(--b2));color:#fff;box-shadow:0 8px 30px rgba(30,107,255,.45)}
+.btn.p:hover{transform:translateY(-2px);box-shadow:0 12px 38px rgba(30,107,255,.65)}
+.btn.g{border-color:var(--line);background:rgba(255,255,255,.03)}
+.btn.g:hover{border-color:var(--b2)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--b2);outline-offset:3px}
+.hero{position:relative;padding:90px 0 70px;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;position:relative}
+.hero h1{font-size:clamp(34px,5.6vw,62px);margin-bottom:20px}
+.hero h1 span{background:linear-gradient(120deg,var(--b1),var(--b2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mu);font-size:18px;max-width:520px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.logo{position:relative;display:grid;place-items:center}
+.logo .orb{width:min(360px,80vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 40%,#0f1a3a,#04060c 70%);border:1px solid var(--line);display:grid;place-items:center;box-shadow:0 0 90px rgba(30,107,255,.35),inset 0 0 60px rgba(30,107,255,.15);animation:fl 6s ease-in-out infinite}
+.orb svg{width:62%}
+@keyframes fl{50%{transform:translateY(-12px)}}
+.chip{position:absolute;background:rgba(17,24,48,.9);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:13px;backdrop-filter:blur(8px)}
+.chip b{display:block;color:var(--b2)}
+.c1{left:-4%;top:14%}.c2{right:-2%;bottom:12%}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:56px}
+.stat{padding:22px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,var(--card),transparent)}
+.stat b{font:700 32px Unbounded,sans-serif;color:var(--b2)}
+.stat span{display:block;color:var(--mu);font-size:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{padding:28px;border:1px solid var(--line);border-radius:20px;background:var(--card);transition:border-color .25s,box-shadow .25s}
+.card:hover{border-color:var(--b1);box-shadow:0 0 40px rgba(30,107,255,.18)}
+.ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,var(--b3),var(--b1));margin-bottom:18px;font-size:22px}
+.card h3{font-size:17px;margin-bottom:8px}
+.card p{margin:0;color:var(--mu);font-size:15px}
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.tabs{display:inline-flex;padding:5px;border:1px solid var(--line);border-radius:999px;margin-bottom:26px;background:var(--card)}
+.tabs button{border:0;background:none;color:var(--mu);padding:10px 22px;border-radius:999px;font:700 14px Manrope,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:linear-gradient(135deg,var(--b1),var(--b2));color:#fff}
+.panel{display:none;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.panel.on{display:grid}
+.panel ul{padding-left:0;list-style:none;margin:16px 0 0;display:grid;gap:10px}
+.panel li::before{content:"✓";color:var(--b2);margin-right:10px;font-weight:700}
+.vis{min-height:220px;border-radius:20px;border:1px solid var(--line);background:radial-gradient(circle at 30% 30%,rgba(30,107,255,.35),transparent 60%),var(--card);display:grid;place-items:center;font:700 22px Unbounded,sans-serif;text-align:center;padding:20px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+.step{padding:24px;border-left:2px solid var(--b1);background:linear-gradient(90deg,rgba(30,107,255,.1),transparent);border-radius:0 16px 16px 0}
+.step::before{counter-increment:s;content:counter(s);font:700 28px Unbounded,sans-serif;color:var(--b2)}
+.step h3{font-size:16px;margin:8px 0 6px}
+.step p{margin:0;color:var(--mu);font-size:14px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.filters button{padding:8px 18px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--mu);font:600 14px Manrope,sans-serif;cursor:pointer}
+.filters button.on{background:var(--b1);border-color:var(--b1);color:#fff}
+.jobs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.job{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:20px 22px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.job h3{font-size:16px;margin-bottom:4px}
+.job small{color:var(--mu)}
+.tag{font-size:12px;padding:4px 10px;border-radius:999px;background:rgba(79,180,255,.12);color:var(--b2);white-space:nowrap}
+.job a{color:var(--b2);font-weight:700;font-size:14px;white-space:nowrap}
+.form{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:start}
+form{padding:28px;border:1px solid var(--line);border-radius:22px;background:var(--card);display:grid;gap:14px;box-shadow:0 0 60px rgba(30,107,255,.12)}
+label{font-size:13px;color:var(--mu);display:grid;gap:6px}
+input,select,textarea{width:100%;padding:13px 15px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--tx);font:inherit}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seg label{cursor:pointer}
+.seg input{position:absolute;opacity:0}
+.seg span{display:block;text-align:center;padding:12px;border:1px solid var(--line);border-radius:12px;color:var(--tx);font-weight:600}
+.seg input:checked+span{background:var(--b1);border-color:var(--b1)}
+.seg input:focus-visible+span{outline:2px solid var(--b2)}
+.note{font-size:13px;color:var(--mu);min-height:20px}
+.ct{display:grid;gap:12px;margin-top:24px}
+.ct a{display:flex;gap:14px;align-items:center;padding:16px 18px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.ct a:hover{border-color:var(--b2)}
+.ct b{display:block}.ct small{color:var(--mu)}
+details{border:1px solid var(--line);border-radius:16px;background:var(--card);margin-bottom:10px;padding:0 22px}
+summary{cursor:pointer;padding:18px 0;font-weight:700;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--b2);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 18px;color:var(--mu)}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mu);font-size:14px}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--b1),var(--b2));box-shadow:0 8px 30px rgba(30,107,255,.6);animation:pu 2.6s infinite}
+.fab svg{width:26px;fill:#fff}
+@keyframes pu{50%{box-shadow:0 0 0 14px rgba(30,107,255,0),0 8px 30px rgba(30,107,255,.6)}}
+@media(max-width:860px){nav ul{display:none}.hero .w,.panel.on,.form{grid-template-columns:1fr}.grid3,.jobs{grid-template-columns:1fr}.stats,.steps{grid-template-columns:1fr 1fr}.chip{display:none}section{padding:60px 0}}
+.pt{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:36px;border-radius:26px;margin-bottom:28px;background:linear-gradient(135deg,rgba(30,107,255,.38),rgba(79,180,255,.06)),var(--card);border:1px solid var(--b1);box-shadow:0 0 70px rgba(30,107,255,.3)}.pt h3{font-size:clamp(26px,4.5vw,44px)}.pt p{margin:10px 0 0;color:var(--mu);max-width:460px}.job.cl{opacity:.5}.job.cl .tag{background:rgba(255,255,255,.06);color:var(--mu)}.cn{color:var(--mu);font-size:14px;white-space:nowrap}
+.lang{display:flex;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--card);margin-left:auto;margin-right:12px}.lang button{border:0;background:none;color:var(--mu);padding:6px 12px;border-radius:999px;font:700 13px Manrope,sans-serif;cursor:pointer}.lang button:focus-visible{outline:2px solid var(--b2)}.lang button[aria-pressed=true]{background:linear-gradient(135deg,var(--b1),var(--b2));color:#fff}
+@media(max-width:560px){.nav>.btn{display:none}.lang{margin-right:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4fb4ff"/><stop offset="1" stop-color="#0a3fd0"/></linearGradient>
+<symbol id="s" viewBox="0 0 100 100"><path d="M78 30H34c-8 0-12 4-12 10v2c0 6 4 9 12 9h32c8 0 12 3 12 9v2c0 7-5 11-13 11H22" fill="none" stroke="url(#g)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></symbol></defs></svg>
+
+<header><div class="w nav">
+<a class="brand" href="#top"><svg><use href="#s"/></svg>HR Help Center</a>
+<nav aria-label="Основное меню"><ul><li><a href="#services">Услуги</a></li><li><a href="#format">Формат</a></li><li><a href="#process">Как мы работаем</a></li><li><a href="#jobs">Вакансии</a></li><li><a href="#faq">Вопросы</a></li></ul></nav>
+<div class="lang" role="group" aria-label="Language"><button data-l="ru" aria-pressed="true">RU</button><button data-l="uz" aria-pressed="false">UZ</button><button data-l="en" aria-pressed="false">EN</button></div>
+<a class="btn p" href="#contact" style="padding:10px 20px">Оставить заявку</a>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="glow" style="width:420px;height:420px;background:#1e6bff;opacity:.35;right:-80px;top:-100px"></div>
+<div class="w"><div>
+<h1>Находим людей, которые <span>двигают ваш бизнес</span></h1>
+<p>HR Help Center подбирает сотрудников для компаний Ташкента. Работаем онлайн и офлайн: от одной вакансии до целого отдела.</p>
+<div class="cta"><a class="btn p" href="#contact">Нужен сотрудник</a><a class="btn g" href="#jobs">Ищу работу</a></div></div>
+<div class="logo"><div class="orb"><svg viewBox="0 0 100 100"><use href="#s"/></svg></div>
+<div class="chip c1"><b>Онлайн и офлайн</b>собеседования</div><div class="chip c2"><b>Ташкент</b>и весь Узбекистан</div></div></div>
+<div class="w"><div class="stats">
+<div class="stat"><b data-n="350">0</b><span>закрытых вакансий</span></div>
+<div class="stat"><b data-n="80">0</b><span>компаний-партнёров</span></div>
+<div class="stat"><b data-n="7">0</b><span>дней на подбор в среднем</span></div>
+<div class="stat"><b data-n="95">0</b><span>% кандидатов проходят испытательный срок</span></div></div></div></div>
+
+<section id="services"><div class="w"><h2>Что мы делаем для компаний</h2><p class="sub">Берём на себя поиск, проверку и первое знакомство с кандидатом.</p>
+<div class="grid3">
+<div class="card"><div class="ic">🎯</div><h3>Подбор по вакансиям</h3><p>Продажи, офис, склад, IT, сервис. Присылаем только тех, кто подходит под ваши требования.</p></div>
+<div class="card"><div class="ic">👥</div><h3>Массовый найм</h3><p>Нужно закрыть 10, 30 или 100 позиций быстро? Соберём команду под ваш запуск.</p></div>
+<div class="card"><div class="ic">🔍</div><h3>Проверка кандидатов</h3><p>Проверяем опыт, рекомендации и мотивацию, чтобы вы не тратили время на лишние встречи.</p></div>
+<div class="card"><div class="ic">📋</div><h3>Описание вакансий</h3><p>Пишем понятные объявления и размещаем их там, где ищут работу в Узбекистане.</p></div>
+<div class="card"><div class="ic">🤝</div><h3>Сопровождение</h3><p>Помогаем с оформлением и следим за адаптацией нового сотрудника в первые недели.</p></div>
+<div class="card"><div class="ic">🔄</div><h3>Гарантия замены</h3><p>Если сотрудник не подошёл в гарантийный срок, подберём нового без доплаты.</p></div>
+</div></div></section>
+
+<section class="alt" id="format"><div class="w"><h2>Онлайн или офлайн: выбирайте удобно</h2><p class="sub">Формат работы подстроим под вас.</p>
+<div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-t="0">Онлайн</button><button role="tab" aria-selected="false" data-t="1">Офлайн</button></div>
+<div class="panel on" data-p="0"><div><h3>Всё через Telegram и видеосвязь</h3><ul><li>Заявка и обсуждение вакансии в Telegram</li><li>Видеособеседования с кандидатами</li><li>Резюме и отчёты присылаем в удобном формате</li><li>Быстрый ответ в течение дня</li></ul></div><div class="vis">Подбор из любой точки</div></div>
+<div class="panel" data-p="1"><div><h3>Личная встреча в Ташкенте</h3><ul><li>Приезжаем в ваш офис и знакомимся с командой</li><li>Проводим собеседования очно</li><li>Помогаем с организацией дня открытых дверей</li><li>Встречи с кандидатами в удобном месте</li></ul></div><div class="vis">Живое общение в Ташкенте</div></div>
+</div></section>
+
+<section id="process"><div class="w"><h2>Как мы работаем</h2><p class="sub">Четыре понятных шага от заявки до выхода сотрудника.</p>
+<div class="steps">
+<div class="step"><h3>Заявка</h3><p>Вы рассказываете, кого ищете, и мы уточняем условия.</p></div>
+<div class="step"><h3>Поиск</h3><p>Ищем и отбираем кандидатов из базы и по рекомендациям.</p></div>
+<div class="step"><h3>Встречи</h3><p>Присылаем лучших, организуем собеседования онлайн или офлайн.</p></div>
+<div class="step"><h3>Выход</h3><p>Сотрудник приступает к работе, мы на связи в период адаптации.</p></div>
+</div></div></section>
+
+<section class="alt" id="jobs"><div class="w"><h2>Открытые вакансии</h2><p class="sub">Нажмите «Откликнуться», и мы откроем чат в Telegram с готовым сообщением.</p>
+<div class="pt"><div><h3>Нуждаемся в партнёрах</h3><p>Хотите работать вместе? Напишите нам в Telegram, обсудим сотрудничество.</p></div><a class="btn p" href="https://t.me/muzax77?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D1%91%D1%80%D1%81%D1%82%D0%B2%D0%BE" target="_blank" rel="noopener">Написать партнёру</a></div>
+<div class="filters" id="f"><button class="on" data-c="all">Все</button><button data-c="sales">Продажи</button><button data-c="office">Офис</button><button data-c="service">Сервис</button><button data-c="it">IT</button></div>
+<div class="jobs" id="jl"></div></div></section>
+
+<section id="contact"><div class="w form"><div><h2>Оставьте заявку</h2><p class="sub" style="margin-bottom:0">Заполните форму, и мы откроем Telegram с вашим сообщением. Или свяжитесь напрямую.</p>
+<div class="ct">
+<a href="https://t.me/muzax77" target="_blank" rel="noopener"><span class="ic" style="margin:0">✈️</span><span><b>Telegram</b><small>@muzax77</small></span></a>
+<a href="tel:+998938741113"><span class="ic" style="margin:0">📞</span><span><b>93 874 11 13</b><small>Звоните в рабочее время</small></span></a>
+<a href="https://instagram.com/hr_help_center" target="_blank" rel="noopener"><span class="ic" style="margin:0">📷</span><span><b>Instagram</b><small>hr_help_center</small></span></a></div></div>
+<form id="fm">
+<div class="seg"><label><input type="radio" name="r" value="Ищу сотрудника" checked><span>Я компания</span></label><label><input type="radio" name="r" value="Ищу работу"><span>Я кандидат</span></label></div>
+<label>Ваше имя<input name="n" required autocomplete="name"></label>
+<label>Телефон<input name="p" type="tel" required autocomplete="tel" placeholder="93 000 00 00"></label>
+<label>Вакансия или должность<input name="v" placeholder="Например, менеджер по продажам"></label>
+<label>Формат<select name="f"><option>Онлайн</option><option>Офлайн</option><option>Не важно</option></select></label>
+<label>Комментарий<textarea name="c" rows="3"></textarea></label>
+<button class="btn p" type="submit" style="justify-content:center">Отправить в Telegram</button>
+<div class="note" id="nt" role="status"></div></form></div></section>
+
+<section class="alt" id="faq"><div class="w"><h2>Частые вопросы</h2><p class="sub">Если ответа нет, напишите нам в Telegram.</p>
+<details><summary>Сколько стоят ваши услуги?</summary><p>Стоимость зависит от вакансии и объёма. Напишите нам, и мы назовём цену после короткого разговора.</p></details>
+<details><summary>За какое время вы находите сотрудника?</summary><p>Обычно первые кандидаты приходят в течение нескольких дней. Сроки зависят от сложности позиции.</p></details>
+<details><summary>Работаете только в Ташкенте?</summary><p>Основной офлайн-формат у нас в Ташкенте, а онлайн можем работать с компаниями из других городов.</p></details>
+<details><summary>Что если сотрудник не подошёл?</summary><p>В гарантийный период мы подберём замену. Условия обсуждаем заранее.</p></details>
+<details><summary>Кандидату нужно платить?</summary><p>Условия для кандидатов уточняйте у нас в Telegram перед откликом.</p></details>
+</div></section>
+</main>
+
+<footer><div class="w"><span>© 2026 HR Help Center, Ташкент</span><span>Telegram @muzax77 · 93 874 11 13</span></div></footer>
+<a class="fab" href="https://t.me/muzax77" target="_blank" rel="noopener" aria-label="Написать в Telegram"><svg viewBox="0 0 24 24"><path d="M21.5 3.5 2.8 10.7c-1.3.5-1.3 1.2-.2 1.5l4.8 1.5 1.8 5.5c.2.6.4.8.9.8s.7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.2-15c.3-1.2-.5-1.8-1.6-1.5zM8.2 13.5l10.6-6.7c.5-.3 1-.1.6.2l-8.700 7.900-.3 3.600z"/></svg></a>
+
+<script>
+var J=[["Менеджер по продажам","sales","Ташкент · офис"],["Оператор call-центра","sales","Онлайн"],["Администратор","office","Ташкент · офис"],["Офис-менеджер","office","Ташкент · офис"],["Бухгалтер","office","Гибрид"],["Официант / бариста","service","Ташкент"],["Курьер","service","Ташкент"],["Frontend-разработчик","it","Онлайн"],["SMM-менеджер","it","Онлайн"],["HR-специалист","office","Гибрид"]];
+var L=document.getElementById("jl");
+function draw(c){L.innerHTML="";J.forEach(function(j){if(c!=="all"&&j[1]!==c)return;var d=document.createElement("div");d.className="job";d.innerHTML='<div><h3></h3><small></small></div><div style="text-align:right"><span class="tag">Открыта</span><br><a target="_blank" rel="noopener">Откликнуться</a></div>';d.querySelector("h3").textContent=j[0];d.querySelector("small").textContent=j[2];d.querySelector("a").href="https://t.me/muzax77?text="+encodeURIComponent("Здравствуйте! Откликаюсь на вакансию: "+j[0]);if(j[0]!=="Курьер"){d.classList.add("cl");d.querySelector(".tag").textContent="Закрыта";d.querySelector("a").outerHTML='<span class="cn">Набор закрыт</span>'}L.appendChild(d)})}
+draw("all");
+document.getElementById("f").onclick=function(e){var b=e.target.closest("button");if(!b)return;this.querySelectorAll("button").forEach(function(x){x.classList.remove("on")});b.classList.add("on");draw(b.dataset.c)};
+document.querySelectorAll(".tabs button").forEach(function(b){b.onclick=function(){document.querySelectorAll(".tabs button").forEach(function(x){x.setAttribute("aria-selected",x===b)});document.querySelectorAll(".panel").forEach(function(p){p.classList.toggle("on",p.dataset.p===b.dataset.t)})}});
+document.getElementById("fm").onsubmit=function(e){e.preventDefault();var d=new FormData(this),t="Здравствуйте! "+d.get("r")+".\nИмя: "+d.get("n")+"\nТелефон: "+d.get("p")+"\nВакансия: "+(d.get("v")||"—")+"\nФормат: "+d.get("f")+"\nКомментарий: "+(d.get("c")||"—");window.open("https://t.me/muzax77?text="+encodeURIComponent(t),"_blank");document.getElementById("nt").textContent="Открываем Telegram. Если окно не открылось, напишите нам: @muzax77"};
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(!x.isIntersecting)return;io.unobserve(x.target);var el=x.target,n=+el.dataset.n,i=0,s=Math.max(1,Math.round(n/40));var t=setInterval(function(){i+=s;if(i>=n){i=n;clearInterval(t)}el.textContent=i+(n>=300?"+":"")},30)})});
+document.querySelectorAll("[data-n]").forEach(function(e){io.observe(e)});
+var D={};("Услуги|Xizmatlar|Services\nФормат|Format|Format\nКак мы работаем|Qanday ishlaymiz|How we work\nВакансии|Vakansiyalar|Jobs\nВопросы|Savollar|FAQ\nОставить заявку|Ariza qoldirish|Send request\nНаходим людей, которые|Sizga kerakli odamlarni topamiz,|We find people who\nдвигают ваш бизнес|biznesingiz o‘sishi uchun|move your business forward\nHR Help Center подбирает сотрудников для компаний Ташкента. Работаем онлайн и офлайн: от одной вакансии до целого отдела.|HR Help Center Toshkent kompaniyalari uchun xodimlar tanlaydi. Onlayn va oflayn ishlaymiz: bitta vakansiyadan butun bo‘limgacha.|HR Help Center recruits staff for companies in Tashkent. We work online and offline, from a single vacancy to an entire department.\nНужен сотрудник|Xodim kerak|I need staff\nИщу работу|Ish qidiryapman|I’m looking for a job\nОнлайн и офлайн|Onlayn va oflayn|Online and offline\nсобеседования|suhbatlar|interviews\nТашкент|Toshkent|Tashkent\nи весь Узбекистан|va butun O‘zbekiston|and all of Uzbekistan\nзакрытых вакансий|yopilgan vakansiyalar|filled vacancies\nкомпаний-партнёров|hamkor kompaniyalar|partner companies\nдней на подбор в среднем|o‘rtacha tanlov kunlari|days to hire on average\n% кандидатов проходят испытательный срок|% nomzodlar sinov muddatidan o‘tadi|% of candidates pass probation\nЧто мы делаем для компаний|Kompaniyalar uchun nima qilamiz|What we do for companies\nБерём на себя поиск, проверку и первое знакомство с кандидатом.|Nomzodlarni qidirish, tekshirish va dastlabki tanishuvni o‘z zimmamizga olamiz.|We handle the search, screening and first meeting with candidates.\nПодбор по вакансиям|Vakansiyalar bo‘yicha tanlov|Vacancy-based recruiting\nПродажи, офис, склад, IT, сервис. Присылаем только тех, кто подходит под ваши требования.|Savdo, ofis, ombor, IT, servis. Faqat talablaringizga mos nomzodlarni yuboramiz.|Sales, office, warehouse, IT, service. We send only those who match your requirements.\nМассовый найм|Ommaviy yollash|Mass hiring\nНужно закрыть 10, 30 или 100 позиций быстро? Соберём команду под ваш запуск.|10, 30 yoki 100 ta o‘rinni tez yopish kerakmi? Ishga tushirishingiz uchun jamoa yig‘amiz.|Need to fill 10, 30 or 100 positions fast? We’ll build a team for your launch.\nПроверка кандидатов|Nomzodlarni tekshirish|Candidate screening\nПроверяем опыт, рекомендации и мотивацию, чтобы вы не тратили время на лишние встречи.|Tajriba, tavsiyalar va motivatsiyani tekshiramiz, ortiqcha uchrashuvlarga vaqt sarflamaysiz.|We check experience, references and motivation so you don’t waste time on extra meetings.\nОписание вакансий|Vakansiya e’lonlari|Job postings\nПишем понятные объявления и размещаем их там, где ищут работу в Узбекистане.|Tushunarli e’lonlar yozamiz va ularni O‘zbekistonda ish qidiriladigan joylarda joylashtiramiz.|We write clear ads and post them where people look for jobs in Uzbekistan.\nСопровождение|Hamrohlik|Onboarding support\nПомогаем с оформлением и следим за адаптацией нового сотрудника в первые недели.|Rasmiylashtirishda yordam beramiz va yangi xodimning dastlabki haftalardagi moslashuvini kuzatamiz.|We help with paperwork and follow the new hire’s adaptation during the first weeks.\nГарантия замены|Almashtirish kafolati|Replacement guarantee\nЕсли сотрудник не подошёл в гарантийный срок, подберём нового без доплаты.|Agar xodim kafolat muddatida to‘g‘ri kelmasa, qo‘shimcha to‘lovsiz yangisini topamiz.|If the employee isn’t a fit within the guarantee period, we’ll find a new one at no extra cost.\nОнлайн или офлайн: выбирайте удобно|Onlayn yoki oflayn: qulayini tanlang|Online or offline: choose what suits you\nФормат работы подстроим под вас.|Ish formatini sizga moslaymiz.|We’ll adapt the format to you.\nОнлайн|Onlayn|Online\nОфлайн|Oflayn|Offline\nВсё через Telegram и видеосвязь|Hammasi Telegram va video aloqa orqali|Everything via Telegram and video calls\nЗаявка и обсуждение вакансии в Telegram|Ariza va vakansiyani muhokama qilish Telegramda|Request and vacancy discussion in Telegram\nВидеособеседования с кандидатами|Nomzodlar bilan video suhbatlar|Video interviews with candidates\nРезюме и отчёты присылаем в удобном формате|Rezyume va hisobotlarni qulay formatda yuboramiz|CVs and reports sent in a convenient format\nБыстрый ответ в течение дня|Kun davomida tezkor javob|Quick reply within a day\nПодбор из любой точки|Istalgan joydan tanlov|Recruiting from anywhere\nЛичная встреча в Ташкенте|Toshkentda shaxsiy uchrashuv|In-person meetings in Tashkent\nПриезжаем в ваш офис и знакомимся с командой|Ofisingizga kelib, jamoa bilan tanishamiz|We visit your office and meet the team\nПроводим собеседования очно|Suhbatlarni yuzma-yuz o‘tkazamiz|We hold interviews in person\nПомогаем с организацией дня открытых дверей|Ochiq eshiklar kunini tashkil etishda yordam beramiz|We help organize an open day\nВстречи с кандидатами в удобном месте|Nomzodlar bilan qulay joyda uchrashuvlar|Meetings with candidates at a convenient place\nЖивое общение в Ташкенте|Toshkentda jonli muloqot|Face-to-face in Tashkent\nЧетыре понятных шага от заявки до выхода сотрудника.|Arizadan xodimning ishga chiqishigacha to‘rtta tushunarli qadam.|Four clear steps from request to the employee’s first day.\nЗаявка|Ariza|Request\nВы рассказываете, кого ищете, и мы уточняем условия.|Kimni qidirayotganingizni aytasiz, biz shartlarni aniqlaymiz.|You tell us who you need, and we clarify the terms.\nПоиск|Qidiruv|Search\nИщем и отбираем кандидатов из базы и по рекомендациям.|Nomzodlarni baza va tavsiyalar orqali qidirib, saralaymiz.|We search and shortlist candidates from our database and referrals.\nВстречи|Uchrashuvlar|Meetings\nПрисылаем лучших, организуем собеседования онлайн или офлайн.|Eng yaxshilarini yuboramiz, suhbatlarni onlayn yoki oflayn tashkil qilamiz.|We send the best ones and arrange interviews online or offline.\nВыход|Ishga chiqish|Start\nСотрудник приступает к работе, мы на связи в период адаптации.|Xodim ishga kirishadi, moslashuv davrida biz aloqadamiz.|The employee starts, and we stay in touch during adaptation.\nОткрытые вакансии|Ochiq vakansiyalar|Open vacancies\nНажмите «Откликнуться», и мы откроем чат в Telegram с готовым сообщением.|«Javob berish» tugmasini bosing, Telegramda tayyor xabar bilan chat ochiladi.|Tap “Apply” and we’ll open a Telegram chat with a ready message.\nВсе|Hammasi|All\nПродажи|Savdo|Sales\nОфис|Ofis|Office\nСервис|Servis|Service\nМенеджер по продажам|Savdo menejeri|Sales manager\nОператор call-центра|Call-markaz operatori|Call center operator\nАдминистратор|Administrator|Administrator\nОфис-менеджер|Ofis menejeri|Office manager\nБухгалтер|Buxgalter|Accountant\nОфициант / бариста|Ofitsiant / barista|Waiter / barista\nКурьер|Kuryer|Courier\nFrontend-разработчик|Frontend dasturchi|Frontend developer\nSMM-менеджер|SMM menejeri|SMM manager\nHR-специалист|HR mutaxassis|HR specialist\nТашкент · офис|Toshkent · ofis|Tashkent · office\nГибрид|Gibrid|Hybrid\nОткрыта|Ochiq|Open\nОткликнуться|Javob berish|Apply\nОставьте заявку|Ariza qoldiring|Leave a request\nЗаполните форму, и мы откроем Telegram с вашим сообщением. Или свяжитесь напрямую.|Shaklni to‘ldiring, biz Telegramni xabaringiz bilan ochamiz. Yoki to‘g‘ridan-to‘g‘ri bog‘laning.|Fill in the form and we’ll open Telegram with your message. Or contact us directly.\nЗвоните в рабочее время|Ish vaqtida qo‘ng‘iroq qiling|Call during working hours\nЯ компания|Men kompaniyaman|I’m a company\nЯ кандидат|Men nomzodman|I’m a candidate\nВаше имя|Ismingiz|Your name\nТелефон|Telefon|Phone\nВакансия или должность|Vakansiya yoki lavozim|Vacancy or position\nНе важно|Farqi yo‘q|Doesn’t matter\nКомментарий|Izoh|Comment\nОтправить в Telegram|Telegramga yuborish|Send to Telegram\nОткрываем Telegram. Если окно не открылось, напишите нам: @muzax77|Telegram ochilmoqda. Agar oyna ochilmasa, bizga yozing: @muzax77|Opening Telegram. If it didn’t open, message us: @muzax77\nЧастые вопросы|Ko‘p beriladigan savollar|FAQ\nЕсли ответа нет, напишите нам в Telegram.|Javob topilmasa, Telegramda yozing.|If you can’t find an answer, message us on Telegram.\nСколько стоят ваши услуги?|Xizmatlaringiz narxi qancha?|How much do your services cost?\nСтоимость зависит от вакансии и объёма. Напишите нам, и мы назовём цену после короткого разговора.|Narx vakansiya va hajmga bog‘liq. Bizga yozing, qisqa suhbatdan keyin narxni aytamiz.|The price depends on the vacancy and volume. Message us and we’ll quote after a short chat.\nЗа какое время вы находите сотрудника?|Xodimni qancha vaqtda topasiz?|How long does it take to find someone?\nОбычно первые кандидаты приходят в течение нескольких дней. Сроки зависят от сложности позиции.|Odatda birinchi nomzodlar bir necha kun ichida keladi. Muddat lavozim murakkabligiga bog‘liq.|Usually the first candidates arrive within a few days. Timing depends on the role’s complexity.\nРаботаете только в Ташкенте?|Faqat Toshkentda ishlaysizmi?|Do you only work in Tashkent?\nОсновной офлайн-формат у нас в Ташкенте, а онлайн можем работать с компаниями из других городов.|Asosiy oflayn format Toshkentda, onlayn esa boshqa shaharlardagi kompaniyalar bilan ham ishlay olamiz.|Our main offline format is in Tashkent, and online we can work with companies from other cities.\nЧто если сотрудник не подошёл?|Xodim to‘g‘ri kelmasa-chi?|What if the employee isn’t a fit?\nВ гарантийный период мы подберём замену. Условия обсуждаем заранее.|Kafolat davrida almashtiramiz. Shartlarni oldindan muhokama qilamiz.|During the guarantee period we’ll find a replacement. We discuss the terms in advance.\nКандидату нужно платить?|Nomzod to‘lashi kerakmi?|Do candidates have to pay?\nУсловия для кандидатов уточняйте у нас в Telegram перед откликом.|Nomzodlar uchun shartlarni javob berishdan oldin Telegramda aniqlang.|Check the terms for candidates with us on Telegram before applying.\n© 2026 HR Help Center, Ташкент|© 2026 HR Help Center, Toshkent|© 2026 HR Help Center, Tashkent\nНапример, менеджер по продажам|Masalan, savdo menejeri|For example, sales manager\nОсновное меню|Asosiy menyu|Main menu\nНаписать в Telegram|Telegramda yozish|Message on Telegram\nHR Help Center — подбор персонала в Ташкенте|HR Help Center — Toshkentda xodimlar tanlovi|HR Help Center — recruiting in Tashkent").split("\n").forEach(function(r){var p=r.split("|");D[p[0]]=[p[1],p[2]]});
+D["Закрыта"]=["Yopiq","Closed"];D["Набор закрыт"]=["Qabul yopilgan","Hiring closed"];D["Нуждаемся в партнёрах"]=["Hamkorlar kerak","We need partners"];D["Хотите работать вместе? Напишите нам в Telegram, обсудим сотрудничество."]=["Birga ishlashni xohlaysizmi? Telegramda yozing, hamkorlikni muhokama qilamiz.","Want to work together? Message us on Telegram and we’ll discuss cooperation."];D["Написать партнёру"]=["Hamkorga yozish","Contact us as a partner"];
+var lang="ru",TT=document.title;
+function tr(s,i){var d=D[s];return lang==="ru"||!d?s:d[i]}
+function apply(){var i=lang==="uz"?0:1,w=document.createTreeWalker(document.body,4),n,a=[];while(n=w.nextNode())a.push(n);a.forEach(function(n){var p=n.parentNode.nodeName;if(p==="SCRIPT"||p==="STYLE")return;if(n.__o===undefined){var t=n.nodeValue.trim();if(!t){n.__o=null;return}n.__o=t;n.__s=n.nodeValue}if(n.__o===null)return;n.nodeValue=n.__s.replace(n.__o,tr(n.__o,i))});document.querySelectorAll("[placeholder],[aria-label]").forEach(function(e){["placeholder","aria-label"].forEach(function(k){if(!e.hasAttribute(k))return;var o="o_"+k;if(!e.dataset[o])e.dataset[o]=e.getAttribute(k);e.setAttribute(k,tr(e.dataset[o],i))})});document.title=tr(TT,i);document.documentElement.lang=lang}
+var od=draw;draw=function(c){od(c);apply()};
+function setLang(l){lang=l;try{localStorage.setItem("hrl",l)}catch(e){}document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===l)});apply()}
+document.querySelector(".lang").onclick=function(e){var b=e.target.closest("button");if(b)setLang(b.dataset.l)};
+document.getElementById("fm").addEventListener("submit",function(){setTimeout(apply,0)});
+try{var sv=localStorage.getItem("hrl");if(sv&&sv!=="ru")setLang(sv)}catch(e){}
+</script>
+</body>
+</html>
